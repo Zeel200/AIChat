@@ -1,0 +1,38 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #51476f;
+}
+
+.app {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 8px;
+}
+
+.prompt-form textarea {
+  width: 96.8%;
+  height: 100px;
+  padding: 8px;
+}
+
+.prompt-form button {
+  margin-top: 10px;
+  padding: 10px 16px;
+}
+
+.response-box {
+  margin-top: 20px;
+  background: #f1f1f1;
+  padding: 15px;
+  border-radius: 6px;
+}
+
+.error {
+  color: red;
+}
+
+.status {
+  color: gray;
+}
